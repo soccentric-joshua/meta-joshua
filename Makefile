@@ -458,3 +458,5 @@ help:
 	@printf "\nBoards:\n"
 	@printf "  joshua-am62a\n"
 	@printf "\n"
+
+.DEFAULT_GOAL := all
