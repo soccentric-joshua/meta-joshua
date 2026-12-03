@@ -19,8 +19,8 @@ LICENSE = "CLOSED"
 LIC_FILES_CHKSUM = "file://LICENSE;md5=c2e1ba48eae067bc9e97d3bc6c8bcbfc"
 
 SRC_URI = " \
-    git://github.com/soccentric-joshua/Joshua-Client.git;protocol=ssh;user=git;branch=develop;destsuffix=git;name=client \
-    git://github.com/soccentric-joshua/Joshua-HAL.git;protocol=ssh;user=git;branch=develop;destsuffix=Joshua-HAL;name=hal \
+    git://github.com/soccentric-joshua/Joshua-Client.git;protocol=ssh;user=git;branch=master;destsuffix=git;name=client \
+    git://github.com/soccentric-joshua/Joshua-HAL.git;protocol=ssh;user=git;branch=master;destsuffix=Joshua-HAL;name=hal \
     file://LICENSE \
 "
 SRCREV_client = "${AUTOREV}"
