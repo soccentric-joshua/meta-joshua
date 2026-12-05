@@ -76,3 +76,4 @@ tmp/
 meta/*
 !meta/meta-joshua/
 !meta/meta-joshua/**
+meta/
