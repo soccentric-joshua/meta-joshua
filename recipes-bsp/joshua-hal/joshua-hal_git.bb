@@ -8,7 +8,7 @@ LICENSE = "CLOSED"
 LIC_FILES_CHKSUM = "file://security.md;md5=7e0b54b7ae66e4fbde0d609c589e2ca0"
 
 SRC_URI = " \
-    git://github.com/soccentric-joshua/Joshua-HAL.git;protocol=ssh;user=git;branch=master \
+    git://github.com/soccentric-joshua/Joshua-HAL.git;protocol=https;user=git;branch=master \
     file://security.md \
 "
 SRCREV = "${AUTOREV}"
