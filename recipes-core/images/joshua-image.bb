@@ -45,18 +45,14 @@ IMAGE_INSTALL:append = " \
     v4l-utils evtest python3-periphery vim \
 "
 
-# Joshua stack — HAL, validation client, services. WebConfig (the
-# configuration daemon) ships via the meta-webconfig layer instead
-# (kas/repos/meta-webconfig.yaml + the IMAGE_INSTALL in kas/common.yaml) —
-# see the removed recipes-app/joshua-configuration/, which duplicated it
-# under the package name "joshua-configuration".
-IMAGE_INSTALL:append = " joshua-hal joshua-client joshua-services"
+# Joshua stack — HAL, validation client, services. WebConfig and
+# Instrumentation are added by joshua-image-production.
+# Validation-only software; joshua-image-production sets this empty.
+JOSHUA_VALIDATION_PACKAGES ?= "joshua-client"
+IMAGE_INSTALL:append = " joshua-hal ${JOSHUA_VALIDATION_PACKAGES} joshua-services"
 
-# Instrumentation (Joshua-Instrumentation's yocto layer,
-# kas/repos/joshua-instrumentation.yaml). am62axx-evm has no descriptor set
-# of its own; INSTR_BOARD maps it to the existing "sitara-am62" set (same
-# Sitara AM62 SoC family) rather than leaving it unmapped.
-IMAGE_INSTALL:append = " instrumentation"
+# Instrumentation is installed by joshua-image-production (recipe in
+# recipes-apps/instrumentation; INSTR_BOARD maps am62axx-evm to "sitara-am62").
 
 # Target debugging and profiling
 IMAGE_FEATURES += "tools-debug"
