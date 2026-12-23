@@ -13,10 +13,10 @@ DESCRIPTION = "Orchestrates hardware validation tests via 35+ module \
 adapters, serializes HAL results to protobuf, spools them in SQLite, and \
 streams them to a Joshua-Server instance over gRPC."
 HOMEPAGE = "https://github.com/soccentric-joshua/Joshua-Client"
-LICENSE = "CLOSED"
-# Upstream is a private repo with no LICENSE file; BitBake requires a
+LICENSE = "AGPL-3.0-only"
+# Upstream is AGPL-3.0-only; BitBake requires a
 # LIC_FILES_CHKSUM entry. We point at a stable local file shipped in SRC_URI.
-LIC_FILES_CHKSUM = "file://LICENSE;md5=c2e1ba48eae067bc9e97d3bc6c8bcbfc"
+LIC_FILES_CHKSUM = "file://LICENSE;md5=73f1eb20517c55bf9493b7dd6e480788"
 
 SRC_URI = " \
     git://github.com/soccentric-joshua/Joshua-Client.git;protocol=https;user=git;branch=master;destsuffix=git;name=client \

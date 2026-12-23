@@ -4,8 +4,8 @@
 SUMMARY = "Joshua Instrumentation on-device management and observability suite"
 DESCRIPTION = "Hub-and-spoke instrumentation: istate hub, nine spokes, one external face"
 HOMEPAGE = "https://joshua.example"
-LICENSE = "MIT"
-LIC_FILES_CHKSUM = "file://LICENSE;md5=faed9bcc3b178f3d68ef2a8a4f3ad0bc"
+LICENSE = "AGPL-3.0-only"
+LIC_FILES_CHKSUM = "file://LICENSE;md5=73f1eb20517c55bf9493b7dd6e480788"
 
 SRC_URI = "git://github.com/soccentric-joshua/Joshua-Instrumentation.git;protocol=https;branch=master"
 # Pinned, not AUTOREV. Two builds of the same release tag must produce the same
@@ -18,7 +18,7 @@ SRC_URI = "git://github.com/soccentric-joshua/Joshua-Instrumentation.git;protoco
 # -- a release build must never silently float.
 # Held in its own variable: referencing SRCREV from inside SRCREV's own
 # expansion is self-referential and bitbake would recurse on it.
-INSTR_SRCREV ?= "480c2a14c29bb31065ec1f67cf5613446be43d8b"
+INSTR_SRCREV ?= "5eccab3e9a851b1645552824bf6e4b2703bd5678"
 SRCREV = "${@d.getVar('AUTOREV') if d.getVar('JOSHUA_DEV_BUILD') == '1' else d.getVar('INSTR_SRCREV')}"
 # One version for the whole suite (REQ §2). This used to read PV from
 # S/VERSION via a python expression: PV -> S -> WORKDIR -> PV (WORKDIR's own

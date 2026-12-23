@@ -70,3 +70,12 @@ make sdk joshua-am62a
 - Show board list and commands: `make help`
 - If kas image is missing: `make kas-image`
 - Rebuild from scratch: `make clean-all && make image joshua-am62a`
+
+## License
+
+Dual licensed.
+
+- **AGPL-3.0-only:** free for personal use, education, research and prototyping. You can also ship it if you publish your source as the [AGPL](LICENSE) requires.
+- **Production license:** for products that keep their source closed, contact info@soccentric.com.
+
+Third-party code in this repository keeps its own license.
