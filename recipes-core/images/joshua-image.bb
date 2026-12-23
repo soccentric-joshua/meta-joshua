@@ -1,7 +1,7 @@
 SUMMARY = "Joshua OS — production image for TI Sitara AM62A/AM64x"
 DESCRIPTION = "Full image with A/B OTA, gRPC/Protobuf, Joshua-HAL, \
                hardware interface tooling, and connectivity."
-HOMEPAGE = "https://github.com/SiliconCentric/Joshua-OS"
+HOMEPAGE = "https://github.com/soccentric-joshua/Joshua-OS"
 LICENSE = "AGPL-3.0-only"
 
 # Base on core-image-full-cmdline (provides bash, sshd-openssh,

@@ -3,7 +3,7 @@ DESCRIPTION = "Meta-package pulling in the gRPC/Protobuf middleware stack \
 used by Joshua-HAL and Joshua-Client. Add this single package group to \
 IMAGE_INSTALL instead of listing individual middleware packages so the set \
 stays consistent across every per-industry Joshua image."
-HOMEPAGE = "https://github.com/SiliconCentric/Joshua-OS"
+HOMEPAGE = "https://github.com/soccentric-joshua/Joshua-OS"
 LICENSE = "AGPL-3.0-only"
 LIC_FILES_CHKSUM = "file://${COMMON_LICENSE_DIR}/AGPL-3.0-only;md5=73f1eb20517c55bf9493b7dd6e480788"
 
